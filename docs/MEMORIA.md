@@ -17,3 +17,4 @@ Esqueleto criado: documentação, pastas, esquema do banco e áreas iniciais. N�
 - Aprovação do professor.
 
 ## Registro (uma linha por tarefa)
+- T01: configurado o pacote Python, as dependências fixadas e o módulo de configuração; o teste passa via `PYTHONPATH`, mas a instalação editável aguarda Python 3.11+ (o ambiente disponível tem Python 3.10.7).

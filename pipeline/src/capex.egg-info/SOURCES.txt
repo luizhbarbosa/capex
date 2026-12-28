@@ -1,0 +1,11 @@
+pyproject.toml
+src/capex/__init__.py
+src/capex/config.py
+src/capex.egg-info/PKG-INFO
+src/capex.egg-info/SOURCES.txt
+src/capex.egg-info/dependency_links.txt
+src/capex.egg-info/top_level.txt
+src/capex/calculo/__init__.py
+src/capex/carga/__init__.py
+src/capex/coleta/__init__.py
+src/capex/limpeza/__init__.py

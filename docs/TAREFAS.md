@@ -4,7 +4,7 @@ Faça na ordem das dependências. Detalhes de cada uma em `docs/tarefas/`.
 
 | Feita | Tarefa | Depende de | Responsável |
 |---|---|---|---|
-| [ ] | [T01. Criar o repositório e o ambiente Python](tarefas/T01.md) | nada | |
+| [ ] | [T01. Criar o repositório e o ambiente Python](tarefas/T01.md) (código pronto; validação da instalação pendente de Python 3.11+) | nada | |
 | [ ] | [T02. Subir o MySQL local](tarefas/T02.md) | T01 | |
 | [ ] | [T03. Explorar os arquivos reais da CVM](tarefas/T03.md) | T01 | |
 | [ ] | [T04. Criar os dados fictícios de teste](tarefas/T04.md) | T03 | |
@@ -36,3 +36,5 @@ Faça na ordem das dependências. Detalhes de cada uma em `docs/tarefas/`.
 | [ ] | [T30. Publicar banco, API e site](tarefas/T30.md) | T29 | |
 | [ ] | [T31. Agendar a coleta semanal](tarefas/T31.md) | T30 | |
 | [ ] | [T32. Preparar a demonstração ao professor](tarefas/T32.md) | T29 | |
+
+
