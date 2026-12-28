@@ -1,0 +1,17 @@
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: ${DB_NAME}
+      MYSQL_USER: ${DB_USER}
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_0900_ai_ci
+    ports:
+      - "127.0.0.1:${DB_PORT}:3306"
+    volumes:
+      - dados_mysql:/var/lib/mysql
+      - ./db/migrations/001_esquema.sql:/docker-entrypoint-initdb.d/001_esquema.sql:ro
+      - ./db/seeds/001_areas_setores.sql:/docker-entrypoint-initdb.d/002_areas_setores.sql:ro
+volumes:
+  dados_mysql:
