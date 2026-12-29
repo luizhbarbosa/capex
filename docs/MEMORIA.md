@@ -19,3 +19,4 @@ Esqueleto criado: documentação, pastas, esquema do banco e áreas iniciais. N�
 ## Registro (uma linha por tarefa)
 - T01: configurado o pacote Python, as dependências fixadas e o módulo de configuração; o teste passa via `PYTHONPATH`, mas a instalação editável aguarda Python 3.11+ (o ambiente disponível tem Python 3.10.7).
 T02: MySQL 8.4 local conferido via Docker (8 tabelas, 4 linhas em area_setor, acentos corretos). Nesta máquina, DB_PORT=3308 porque a 3306 estava ocupada.
+T03: ZIP DFP 2025 e cadastro da CVM conferidos em 29/12/2026; colunas, valores distintos e grafias de setor registrados em REGRAS_DE_DADOS.md. A conta `6.02.01` de imobilizado e intangível foi conferida na DFC de uma companhia de energia. Grafias do seed já correspondiam às fontes; revisão por outra pessoa pendente.
