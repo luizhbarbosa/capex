@@ -32,7 +32,8 @@ def test_baixa_ok(tmp_path):
 
     assert caminho.name == "dfp_cia_aberta_2025.zip"
     assert caminho.read_bytes() == zip_esperado
-    assert ZipFile(caminho).testzip() is None
+    with ZipFile(caminho) as arquivo_zip:
+        assert arquivo_zip.testzip() is None
     assert len(chamadas) == 1
     assert "dfp_cia_aberta_2025.zip" in chamadas[0][0]
     assert chamadas[0][1] is not None
