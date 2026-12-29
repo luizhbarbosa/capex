@@ -7,7 +7,7 @@ Faça na ordem das dependências. Detalhes de cada uma em `docs/tarefas/`.
 | [x ] | [T01. Criar o repositório e o ambiente Python](tarefas/T01.md) (código pronto; validação da instalação pendente de Python 3.11+) | nada | |
 | [ x] | [T02. Subir o MySQL local](tarefas/T02.md) | T01 | |
 | [x ] | [T03. Explorar os arquivos reais da CVM](tarefas/T03.md) (conferência feita; revisão por outra pessoa pendente) | T01 | |
-| [ ] | [T04. Criar os dados fictícios de teste](tarefas/T04.md) | T03 | |
+| [x] | [T04. Criar os dados fictícios de teste](tarefas/T04.md) | T03 | |
 | [ ] | [T05. Baixar o ZIP das demonstrações](tarefas/T05.md) | T01 | |
 | [ ] | [T06. Baixar o cadastro e o IPCA](tarefas/T06.md) | T01 | |
 | [ ] | [T07. Ler e selecionar as linhas](tarefas/T07.md) | T04, T05 | |

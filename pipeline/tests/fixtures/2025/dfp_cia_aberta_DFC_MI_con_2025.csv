@@ -1,0 +1,12 @@
+CNPJ_CIA;DT_REFER;VERSAO;DENOM_CIA;CD_CVM;GRUPO_DFP;MOEDA;ESCALA_MOEDA;ORDEM_EXERC;DT_INI_EXERC;DT_FIM_EXERC;CD_CONTA;DS_CONTA;VL_CONTA;ST_CONTA_FIXA
+00.000.000/0001-01;2025-12-31;1;Alfa Energia;000001;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;ÚLTIMO;2025-01-01;2025-12-31;6.02.01;Aquisição de imobilizado;-100.0000000000;S
+00.000.000/0001-01;2025-12-31;2;Alfa Energia;000001;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;ÚLTIMO;2025-01-01;2025-12-31;6.02.01;Aquisição de imobilizado;-120.0000000000;S
+00.000.000/0001-01;2025-12-31;2;Alfa Energia;000001;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;ÚLTIMO;2025-01-01;2025-12-31;6.02.01.01;Aquisição de imobilizado em obras;-50.0000000000;S
+00.000.000/0001-01;2025-12-31;2;Alfa Energia;000001;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;ÚLTIMO;2025-01-01;2025-12-31;6.02.02;Venda de imobilizado;10.0000000000;S
+00.000.000/0001-01;2025-12-31;2;Alfa Energia;000001;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;ÚLTIMO;2025-01-01;2025-12-31;6.02.03;Aquisição de ativo intangível;-30.0000000000;S
+00.000.000/0001-01;2025-12-31;2;Alfa Energia;000001;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;ÚLTIMO;2025-01-01;2025-12-31;6.01.01;Aquisição de imobilizado;-7.0000000000;S
+00.000.000/0001-01;2025-12-31;2;Alfa Energia;000001;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;PENÚLTIMO;2024-01-01;2024-12-31;6.02.01;Aquisição de imobilizado;-999.0000000000;S
+00.000.000/0001-03;2025-12-31;1;Gama Transmissão;000003;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;ÚLTIMO;2025-01-01;2025-12-31;6.02.01;Ativo de contrato - obras de transmissão;-80.0000000000;S
+00.000.000/0001-04;2025-12-31;1;Delta Sistemas;000004;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;UNIDADE;ÚLTIMO;2025-01-01;2025-12-31;6.02.01;Aplicações financeiras;-500.0000000000;S
+00.000.000/0001-05;2025-12-31;1;Épsilon Dados;000005;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;MIL;ÚLTIMO;2025-01-01;2025-12-31;6.02.01;Aquisição de imobilizado;-10.0000000000;S
+00.000.000/0001-06;2025-12-31;1;Zeta Alimentos;000006;DF Consolidado - Demonstração do Fluxo de Caixa (Método Indireto);REAL;UNIDADE;ÚLTIMO;2025-01-01;2025-12-31;6.02.01;Aquisição de imobilizado;-999.0000000000;S
