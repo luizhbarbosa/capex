@@ -24,7 +24,7 @@ Faça na ordem das dependências. Detalhes de cada uma em `docs/tarefas/`.
 | [x] | [T18. Criar o projeto da API](tarefas/T18.md) (aplicação e testes aprovados pelo usuário) | T02 | |
 | [x] | [T19. Escrever as consultas](tarefas/T19.md) (consultas e testes aprovados pelo usuário) | T18 | |
 | [x] | [T20. Calcular ranking, intensidade e tendência](tarefas/T20.md) (cálculos e testes aprovados pelo usuário) | T18 | |
-| [ ] | [T21. Criar as rotas de status e áreas](tarefas/T21.md) | T19 | |
+| [x] | [T21. Criar as rotas de status e áreas](tarefas/T21.md) (rotas e testes aprovados pelo usuário) | T19 | |
 | [ ] | [T22. Criar as rotas de ranking e empresas](tarefas/T22.md) | T19, T20, T21 | |
 | [ ] | [T23. Criar o projeto React](tarefas/T23.md) | T01 | |
 | [ ] | [T24. Chamar a API e formatar valores](tarefas/T24.md) | T23 | |

@@ -5,6 +5,8 @@ import os
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from app.rotas.geral import router as geral_router
+
 
 def _origens_permitidas() -> list[str]:
     valor = os.getenv("API_ORIGENS", "http://localhost:5173")
@@ -18,6 +20,7 @@ app.add_middleware(
     allow_methods=["GET"],
     allow_headers=[],
 )
+app.include_router(geral_router)
 
 
 @app.get("/saude")
