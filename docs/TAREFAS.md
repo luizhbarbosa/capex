@@ -10,7 +10,7 @@ Faça na ordem das dependências. Detalhes de cada uma em `docs/tarefas/`.
 | [x] | [T04. Criar os dados fictícios de teste](tarefas/T04.md) | T03 | |
 | [x] | [T05. Baixar o ZIP das demonstrações](tarefas/T05.md) | T01 | |
 | [x] | [T06. Baixar o cadastro e o IPCA](tarefas/T06.md) | T01 | |
-| [ ] | [T07. Ler e selecionar as linhas](tarefas/T07.md) | T04, T05 | |
+| [x] | [T07. Ler e selecionar as linhas](tarefas/T07.md) | T04, T05 | |
 | [ ] | [T08. Extrair o CAPEX](tarefas/T08.md) | T07 | |
 | [ ] | [T09. Extrair a receita](tarefas/T09.md) | T07 | |
 | [ ] | [T10. Classificar empresas por setor](tarefas/T10.md) | T03, T04, T06 | |
