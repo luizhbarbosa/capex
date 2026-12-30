@@ -1,0 +1,10 @@
+-- Seed de locais de investimento por UF (T28).
+-- Preencher somente com valores e fontes documentais conferidos à mão.
+-- Exemplo de formato idempotente (manter comentado até ter fonte real):
+--
+-- INSERT INTO local_investimento (cnpj, ano, uf, valor, fonte, conferido_por)
+-- VALUES ('00.000.000/0001-00', 2025, 'SP', 1000000.00, 'Relatório RI 2025 p. X', 'Nome')
+-- ON DUPLICATE KEY UPDATE
+--   valor = VALUES(valor),
+--   fonte = VALUES(fonte),
+--   conferido_por = VALUES(conferido_por);

@@ -29,10 +29,10 @@ Faça na ordem das dependências. Detalhes de cada uma em `docs/tarefas/`.
 | [x] | [T23. Criar o projeto React](tarefas/T23.md) (estrutura, teste e build aprovados pelo usuário) | T01 | |
 | [x] | [T24. Chamar a API e formatar valores](tarefas/T24.md) | T23 | |
 | [x] | [T25. Tela com seletor de área e ranking](tarefas/T25.md) | T24 | |
-| [ ] | [T26. Gráfico e lista de empresas](tarefas/T26.md) | T25 | |
-| [ ] | [T27. Cabeçalho, avisos e fonte](tarefas/T27.md) | T26 | |
-| [ ] | [T28. Conferir os números à mão](tarefas/T28.md) | T17 | |
-| [ ] | [T29. Testar o sistema de ponta a ponta](tarefas/T29.md) | T17, T22, T27 | |
+| [x] | [T26. Gráfico e lista de empresas](tarefas/T26.md) | T25 | |
+| [x] | [T27. Cabeçalho, avisos e fonte](tarefas/T27.md) (componentes e testes aprovados pelo usuário) | T26 | |
+| [x] | [T28. Conferir os números à mão](tarefas/T28.md) (conferência contra CSVs da CVM feita; revisão PDF e `002_locais.sql` pendentes) | T17 | |
+| [x] | [T29. Testar o sistema de ponta a ponta](tarefas/T29.md) (coleta, testes e conferência headless concluídos; revisão por outra pessoa pendente) | T17, T22, T27 | |
 | [ ] | [T30. Publicar banco, API e site](tarefas/T30.md) | T29 | |
 | [ ] | [T31. Agendar a coleta semanal](tarefas/T31.md) | T30 | |
 | [ ] | [T32. Preparar a demonstração ao professor](tarefas/T32.md) | T29 | |

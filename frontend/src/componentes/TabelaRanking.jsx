@@ -31,6 +31,12 @@ export default function TabelaRanking({ setores, onSelecionar }) {
                 <button
                   type="button"
                   onClick={() => onSelecionar?.(item)}
+                  onKeyDown={(evento) => {
+                    if (evento.key === 'Enter') {
+                      evento.preventDefault();
+                      onSelecionar?.(item);
+                    }
+                  }}
                 >
                   {item.setor}
                 </button>

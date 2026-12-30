@@ -1,15 +1,25 @@
 import { useCallback, useEffect, useState } from 'react';
+import Avisos from '../componentes/Avisos.jsx';
+import Cabecalho from '../componentes/Cabecalho.jsx';
+import GraficoCapex from '../componentes/GraficoCapex.jsx';
 import SeletorArea from '../componentes/SeletorArea.jsx';
+import TabelaEmpresas from '../componentes/TabelaEmpresas.jsx';
 import TabelaRanking from '../componentes/TabelaRanking.jsx';
-import { getAreas, getRanking } from '../servicos/api';
+import { getAreas, getEmpresas, getRanking, getStatus } from '../servicos/api';
 
 export default function Painel() {
+  const [status, setStatus] = useState(null);
   const [areas, setAreas] = useState([]);
   const [areaId, setAreaId] = useState(null);
   const [setores, setSetores] = useState([]);
   const [carregando, setCarregando] = useState(true);
   const [erro, setErro] = useState(null);
   const [tentativa, setTentativa] = useState(0);
+
+  const [setorSelecionado, setSetorSelecionado] = useState(null);
+  const [empresas, setEmpresas] = useState([]);
+  const [carregandoEmpresas, setCarregandoEmpresas] = useState(false);
+  const [erroEmpresas, setErroEmpresas] = useState(null);
 
   const carregarAreas = useCallback(() => {
     setCarregando(true);
@@ -32,6 +42,15 @@ export default function Painel() {
 
   useEffect(() => {
     carregarAreas();
+    Promise.resolve(getStatus())
+      .then((dados) => {
+        if (dados) {
+          setStatus(dados);
+        }
+      })
+      .catch(() => {
+        setStatus(null);
+      });
   }, [carregarAreas]);
 
   useEffect(() => {
@@ -42,6 +61,9 @@ export default function Painel() {
     let cancelado = false;
     setCarregando(true);
     setErro(null);
+    setSetorSelecionado(null);
+    setEmpresas([]);
+    setErroEmpresas(null);
 
     getRanking(areaId)
       .then((dados) => {
@@ -62,6 +84,23 @@ export default function Painel() {
     };
   }, [areaId, tentativa]);
 
+  function selecionarSetor(setor) {
+    setSetorSelecionado(setor);
+    setEmpresas([]);
+    setErroEmpresas(null);
+    setCarregandoEmpresas(true);
+
+    getEmpresas(setor.setor_id)
+      .then((lista) => {
+        setEmpresas(lista || []);
+        setCarregandoEmpresas(false);
+      })
+      .catch((falha) => {
+        setErroEmpresas(falha?.message || 'Erro ao carregar empresas.');
+        setCarregandoEmpresas(false);
+      });
+  }
+
   function tentarDeNovo() {
     if (areaId === null) {
       carregarAreas();
@@ -72,6 +111,9 @@ export default function Painel() {
 
   return (
     <section>
+      <Cabecalho status={status} />
+      <Avisos />
+
       {areas.length > 0 && (
         <SeletorArea
           areas={areas}
@@ -96,7 +138,26 @@ export default function Painel() {
       )}
 
       {!carregando && !erro && setores.length > 0 && (
-        <TabelaRanking setores={setores} />
+        <>
+          <TabelaRanking setores={setores} onSelecionar={selecionarSetor} />
+          <GraficoCapex setores={setores} />
+        </>
+      )}
+
+      {setorSelecionado && (
+        <section>
+          <h2>Empresas: {setorSelecionado.setor}</h2>
+          {carregandoEmpresas && <p>Carregando empresas…</p>}
+          {!carregandoEmpresas && erroEmpresas && (
+            <p role="alert">{erroEmpresas}</p>
+          )}
+          {!carregandoEmpresas && !erroEmpresas && empresas.length === 0 && (
+            <p>Sem empresas cadastradas para este setor.</p>
+          )}
+          {!carregandoEmpresas && !erroEmpresas && empresas.length > 0 && (
+            <TabelaEmpresas empresas={empresas} />
+          )}
+        </section>
       )}
     </section>
   );
