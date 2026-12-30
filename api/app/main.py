@@ -1,0 +1,25 @@
+"""Aplicação FastAPI do monitoramento de CAPEX."""
+
+import os
+
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+
+def _origens_permitidas() -> list[str]:
+    valor = os.getenv("API_ORIGENS", "http://localhost:5173")
+    return [origem.strip() for origem in valor.split(",") if origem.strip()]
+
+
+app = FastAPI()
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=_origens_permitidas(),
+    allow_methods=["GET"],
+    allow_headers=[],
+)
+
+
+@app.get("/saude")
+def saude() -> dict[str, str]:
+    return {"status": "ok"}

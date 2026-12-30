@@ -4,3 +4,5 @@ SQLAlchemy==2.0.44
 PyMySQL==1.1.2
 python-dotenv==1.2.4
 pytest==9.2.0
+certifi==2026.11.20
+cryptography==51.0.1
