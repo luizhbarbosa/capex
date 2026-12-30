@@ -26,9 +26,9 @@ Faça na ordem das dependências. Detalhes de cada uma em `docs/tarefas/`.
 | [x] | [T20. Calcular ranking, intensidade e tendência](tarefas/T20.md) (cálculos e testes aprovados pelo usuário) | T18 | |
 | [x] | [T21. Criar as rotas de status e áreas](tarefas/T21.md) (rotas e testes aprovados pelo usuário) | T19 | |
 | [x] | [T22. Criar as rotas de ranking e empresas](tarefas/T22.md) | T19, T20, T21 | |
-| [ ] | [T23. Criar o projeto React](tarefas/T23.md) | T01 | |
-| [ ] | [T24. Chamar a API e formatar valores](tarefas/T24.md) | T23 | |
-| [ ] | [T25. Tela com seletor de área e ranking](tarefas/T25.md) | T24 | |
+| [x] | [T23. Criar o projeto React](tarefas/T23.md) (estrutura, teste e build aprovados pelo usuário) | T01 | |
+| [x] | [T24. Chamar a API e formatar valores](tarefas/T24.md) | T23 | |
+| [x] | [T25. Tela com seletor de área e ranking](tarefas/T25.md) | T24 | |
 | [ ] | [T26. Gráfico e lista de empresas](tarefas/T26.md) | T25 | |
 | [ ] | [T27. Cabeçalho, avisos e fonte](tarefas/T27.md) | T26 | |
 | [ ] | [T28. Conferir os números à mão](tarefas/T28.md) | T17 | |
