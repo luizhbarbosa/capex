@@ -6,6 +6,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.rotas.geral import router as geral_router
+from app.rotas.ranking import router as ranking_router
 
 
 def _origens_permitidas() -> list[str]:
@@ -21,6 +22,7 @@ app.add_middleware(
     allow_headers=[],
 )
 app.include_router(geral_router)
+app.include_router(ranking_router)
 
 
 @app.get("/saude")
