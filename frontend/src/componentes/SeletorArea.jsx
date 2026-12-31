@@ -1,18 +1,26 @@
 export default function SeletorArea({ areas, valor, onChange }) {
   return (
-    <div>
-      <label htmlFor="seletor-area">Área</label>{' '}
-      <select
-        id="seletor-area"
-        value={valor ?? ''}
-        onChange={(evento) => onChange(Number(evento.target.value))}
+    <div className="seletor-area">
+      <span className="seletor-area__rotulo" id="rotulo-area">
+        Área
+      </span>
+      <div
+        className="seletor-area__opcoes"
+        role="group"
+        aria-labelledby="rotulo-area"
       >
         {areas.map((area) => (
-          <option key={area.id} value={area.id}>
+          <button
+            className="seletor-area__botao"
+            key={area.id}
+            type="button"
+            aria-pressed={valor === area.id}
+            onClick={() => onChange(area.id)}
+          >
             {area.nome}
-          </option>
+          </button>
         ))}
-      </select>
+      </div>
     </div>
   );
 }

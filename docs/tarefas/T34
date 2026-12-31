@@ -1,0 +1,20 @@
+# T34: Gráfico legível
+
+**Depende de:** T33
+
+## Passos
+1. Usar barras horizontais.
+2. Eixo de valores como `R$ 10 bi`; texto `#334155`, 14 px.
+3. Escrever o valor no fim de cada barra, com espaço para nomes longos.
+
+## Testes
+- A função de formatação converte 37900000000 em `R$ 37,9 bi` e 1200000000 em `R$ 1,2 bi`.
+
+## Pronto quando
+- Nenhum número cortado ou apagado, no computador e em 360 px.
+
+## Regras
+- Só tela: não mudar cálculo, API ou banco, nem adicionar bibliotecas.
+- Antes de codar, confirmar os arquivos reais em `frontend/`, listar os que serão alterados e mostrar o plano.
+- Se um teste antigo precisar mudar, avisar antes.
+- No fim: `cd frontend && npm test && npm run build`, e um print antes e depois.

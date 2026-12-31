@@ -15,6 +15,11 @@ describe('dinheiro', () => {
     expect(normalizar(dinheiro('45000.00'))).toBe('R$ 45,0 mil');
   });
 
+  it('formata valores de referência do gráfico', () => {
+    expect(normalizar(dinheiro(37900000000))).toBe('R$ 37,9 bi');
+    expect(normalizar(dinheiro(1200000000))).toBe('R$ 1,2 bi');
+  });
+
   it('formata negativos', () => {
     expect(normalizar(dinheiro('-5000000.00'))).toBe('-R$ 5,0 mi');
   });

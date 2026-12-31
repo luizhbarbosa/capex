@@ -122,6 +122,16 @@ export default function Painel() {
         />
       )}
 
+      <aside
+        className="aviso-dupla-contagem"
+        aria-label="Aviso sobre versão preliminar"
+      >
+        <p>
+          Versão preliminar: os totais podem contar o mesmo investimento na
+          holding e na controlada (ex.: Claro, em Telecomunicações).
+        </p>
+      </aside>
+
       {carregando && <p>Carregando…</p>}
 
       {!carregando && erro && (

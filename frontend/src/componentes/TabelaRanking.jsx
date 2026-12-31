@@ -44,7 +44,13 @@ export default function TabelaRanking({ setores, onSelecionar }) {
               <td>{dinheiro(item.capex)}</td>
               <td>{percentual(item.intensidade)}</td>
               <td>{percentual(item.variacao)}</td>
-              <td>{rotuloTendencia(item.tendencia)}</td>
+              <td>
+                <span
+                  className={`tendencia tendencia--${item.tendencia || 'sem-base'}`}
+                >
+                  {rotuloTendencia(item.tendencia)}
+                </span>
+              </td>
             </tr>
           ))}
         </tbody>
