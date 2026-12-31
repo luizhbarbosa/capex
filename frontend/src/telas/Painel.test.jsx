@@ -1,5 +1,5 @@
 import '@testing-library/jest-dom/vitest';
-import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import * as api from '../servicos/api';
 import Painel from './Painel.jsx';
@@ -38,7 +38,8 @@ describe('Painel', () => {
 
     render(<Painel />);
 
-    expect(await screen.findByText('Energia Elétrica')).toBeInTheDocument();
+    const tabela = await screen.findByRole('table');
+    expect(within(tabela).getByText('Energia Elétrica')).toBeInTheDocument();
     expect(api.getRanking).toHaveBeenCalledWith(2);
   });
 
@@ -64,7 +65,10 @@ describe('Painel', () => {
     );
 
     render(<Painel />);
-    await screen.findByText('Comunicação e Informática');
+    const tabelaInicial = await screen.findByRole('table');
+    expect(
+      within(tabelaInicial).getByText('Comunicação e Informática')
+    ).toBeInTheDocument();
 
     const botaoEletrica = screen.getByRole('button', { name: 'Elétrica' });
     expect(botaoEletrica).toHaveAttribute('aria-pressed', 'false');
@@ -74,7 +78,11 @@ describe('Painel', () => {
       expect(api.getRanking).toHaveBeenLastCalledWith(2);
       expect(botaoEletrica).toHaveAttribute('aria-pressed', 'true');
     });
-    expect(await screen.findByText('Energia Elétrica')).toBeInTheDocument();
+    await waitFor(() => {
+      expect(
+        within(screen.getByRole('table')).getByText('Energia Elétrica')
+      ).toBeInTheDocument();
+    });
   });
 
   it('erro', async () => {
@@ -122,10 +130,16 @@ describe('Painel', () => {
     );
 
     render(<Painel />);
-    await screen.findByText('Energia Elétrica');
+    const tabelaInicial = await screen.findByRole('table');
+    expect(within(tabelaInicial).getByText('Energia Elétrica')).toBeInTheDocument();
 
     fireEvent.click(screen.getByRole('button', { name: 'Computação' }));
-    const setorComputacao = await screen.findByText(
+    await waitFor(() => {
+      expect(
+        within(screen.getByRole('table')).getByText('Comunicação e Informática')
+      ).toBeInTheDocument();
+    });
+    const setorComputacao = within(screen.getByRole('table')).getByText(
       'Comunicação e Informática'
     );
     const aviso = screen.getByText(

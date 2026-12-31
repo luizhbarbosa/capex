@@ -133,6 +133,50 @@ button {
   border-color: var(--destaque);
 }
 
+.resumo-area {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--espaco-2);
+  margin: var(--espaco-2) 0 var(--espaco-3);
+}
+
+.cartao-resumo {
+  min-width: 0;
+  padding: var(--espaco-2);
+  background: var(--bloco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+}
+
+.cartao-resumo__selo {
+  display: inline-block;
+  padding: 2px var(--espaco-1);
+  color: var(--texto-secundario);
+  background: var(--fundo);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.cartao-resumo h2 {
+  margin: var(--espaco-1) 0;
+  font-size: 0.95rem;
+}
+
+.cartao-resumo__valor {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.cartao-resumo__detalhe {
+  margin: var(--espaco-1) 0 0;
+  color: var(--texto-secundario);
+  font-size: 0.9rem;
+}
+
 button:focus-visible {
   outline: 3px solid var(--destaque);
   outline-offset: 2px;
@@ -192,5 +236,9 @@ td button {
     border: 0;
     border-radius: 0;
     min-height: 100vh;
+  }
+
+  .resumo-area {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

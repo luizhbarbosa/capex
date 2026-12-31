@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import Avisos from '../componentes/Avisos.jsx';
 import Cabecalho from '../componentes/Cabecalho.jsx';
 import GraficoCapex from '../componentes/GraficoCapex.jsx';
+import ResumoArea from '../componentes/ResumoArea.jsx';
 import SeletorArea from '../componentes/SeletorArea.jsx';
 import TabelaEmpresas from '../componentes/TabelaEmpresas.jsx';
 import TabelaRanking from '../componentes/TabelaRanking.jsx';
@@ -149,6 +150,7 @@ export default function Painel() {
 
       {!carregando && !erro && setores.length > 0 && (
         <>
+          <ResumoArea setores={setores} />
           <TabelaRanking setores={setores} onSelecionar={selecionarSetor} />
           <GraficoCapex setores={setores} />
         </>

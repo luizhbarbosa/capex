@@ -39,7 +39,7 @@ Faça na ordem das dependências. Detalhes de cada uma em `docs/tarefas/`.
 | [x] | [T33. Aviso de dupla contagem](tarefas/t33) | T27 | |
 | [x] | [T34. Gráfico legível](tarefas/T34) (aprovada pelo usuário) | T33 | |
 | [x] | [T35. Padrão visual e botões de área](tarefas/T35.md) (paleta, botões acessíveis e responsividade conferidos; 21 testes e build passaram) | T34 | |
-| [ ] | [T36. Cartões de resumo](tarefas/T36.md) | T35 | |
+| [x] | [T36. Cartões de resumo](tarefas/T36.md) (três cartões preliminares; 23 testes e build passaram; desktop e 360 px conferidos) | T35 | |
 | [ ] | [T37. Setores e lista de empresas](tarefas/T37.md) | T35 | |
 
 
